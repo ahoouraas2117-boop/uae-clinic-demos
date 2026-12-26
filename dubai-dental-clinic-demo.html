@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>عيادة النخبة لطب الأسنان | Elite Dental Clinic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --surface: #FFFFFF;
+      --navy: #0F2336;
+      --navy-soft: #1B3954;
+      --gold: #C5A059;
+      --gold-light: #E8D7B2;
+      --text: #1B242C;
+      --muted: #64707D;
+      --border: #E8E1D5;
+      --whatsapp: #1FA855;
+      --shadow: 0 18px 45px rgba(15, 35, 54, 0.08);
+      --radius: 20px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body[dir="ltr"] {
+      font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif;
+    }
+
+    .container {
+      width: min(1140px, 92%);
+      margin: 0 auto;
+    }
+
+    /* Top Bar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      background: rgba(250, 247, 242, 0.9);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--navy);
+    }
+
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--navy), var(--navy-soft));
+      border: 1px solid rgba(197, 160, 89, 0.55);
+      display: grid;
+      place-items: center;
+      color: var(--gold-light);
+      font-weight: 800;
+      font-size: 18px;
+    }
+
+    .brand-name { font-weight: 800; font-size: 16px; line-height: 1.2; }
+    .brand-sub { font-size: 11px; color: var(--muted); letter-spacing: 0.4px; }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--navy);
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .lang-btn {
+      border: 1px solid var(--gold);
+      background: transparent;
+      color: var(--navy);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 12px;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+
+    .lang-btn:hover { background: var(--gold-light); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 12px 20px;
+      border-radius: 14px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:hover { transform: translateY(-2px); }
+
+    .btn-primary {
+      background: var(--navy);
+      color: #fff;
+      box-shadow: 0 12px 24px rgba(15, 35, 54, 0.18);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #D1B06A, var(--gold));
+      color: var(--navy);
+    }
+
+    .btn-wa {
+      background: var(--whatsapp);
+      color: #fff;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 58px 0 48px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--gold-light);
+      color: var(--navy);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: clamp(30px, 4.3vw, 48px);
+      line-height: 1.22;
+      color: var(--navy);
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 16px;
+      margin-bottom: 26px;
+      max-width: 58ch;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 30px;
+    }
+
+    .trust-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .trust-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+    }
+
+    .trust-item strong {
+      display: block;
+      font-size: 20px;
+      color: var(--navy);
+    }
+
+    .trust-item span {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Hero Booking Card */
+    .hero-card {
+      background: linear-gradient(165deg, var(--navy) 0%, #17334C 100%);
+      color: #fff;
+      border-radius: 26px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(197, 160, 89, 0.35);
+    }
+
+    .hero-card h2 {
+      font-size: 20px;
+      margin-bottom: 6px;
+      color: var(--gold-light);
+    }
+
+    .hero-card p {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.78);
+      margin-bottom: 18px;
+    }
+
+    .field { margin-bottom: 12px; }
+    .field label {
+      display: block;
+      font-size: 12px;
+      margin-bottom: 5px;
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+
+    .field input, .field select {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+    }
+
+    .field select option { color: var(--navy); }
+
+    .card-note {
+      margin-top: 12px;
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.68);
+      text-align: center;
+    }
+
+    /* Sections */
+    section { padding: 54px 0; }
+    .section-head {
+      text-align: center;
+      max-width: 620px;
+      margin: 0 auto 34px;
+    }
+
+    .section-head span {
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .section-head h2 {
+      font-size: clamp(24px, 3vw, 34px);
+      color: var(--navy);
+      margin-top: 4px;
+    }
+
+    .section-head p { color: var(--muted); font-size: 14px; margin-top: 8px; }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: 0 8px 24px rgba(15, 35, 54, 0.04);
+    }
+
+    .icon-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: var(--gold-light);
+      color: var(--navy);
+      display: grid;
+      place-items: center;
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .card h3 { color: var(--navy); font-size: 18px; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 14px; }
+
+    .price-tag {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: #F4EFE6;
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 12px;
+    }
+
+    /* Highlights / VIP */
+    .vip-box {
+      background: var(--navy);
+      color: #fff;
+      border-radius: 26px;
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .vip-box h2 { font-size: 28px; color: var(--gold-light); margin-bottom: 10px; }
+    .vip-list { list-style: none; display: grid; gap: 10px; margin-top: 16px; }
+    .vip-list li { font-size: 14px; color: rgba(255,255,255,0.9); }
+
+    .insurance-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+
+    .pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 10px 18px;
+      border-radius: 999px;
+    }
+
+    footer {
+      background: var(--navy);
+      color: rgba(255,255,255,0.75);
+      padding: 32px 0;
+      margin-top: 40px;
+      font-size: 13px;
+    }
+
+    .footer-flex {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+      align-items: center;
+    }
+
+    /* Floating WhatsApp */
+    .wa-float {
+      position: fixed;
+      bottom: 20px;
+      inset-inline-end: 20px;
+      z-index: 60;
+      background: var(--whatsapp);
+      color: #fff;
+      text-decoration: none;
+      padding: 13px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 14px;
+      box-shadow: 0 14px 30px rgba(31, 168, 85, 0.35);
+    }
+
+    @media (max-width: 900px) {
+      .nav-links { display: none; }
+      .hero-grid, .vip-box, .grid-3 { grid-template-columns: 1fr; }
+      .trust-strip { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#">
+        <div class="brand-mark">✦</div>
+        <div>
+          <div class="brand-name" data-i18n="brandName">عيادة النخبة لطب الأسنان</div>
+          <div class="brand-sub" data-i18n="brandSub">DUBAI • JUMEIRAH • VIP CARE</div>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#services" data-i18n="navServices">الخدمات</a></li>
+        <li><a href="#vip" data-i18n="navVip">تجربة كبار الشخصيات</a></li>
+        <li><a href="#insurance" data-i18n="navInsurance">التأمين والتقسيط</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="lang-btn" id="langToggle" type="button">EN / العربية</button>
+        <a class="btn btn-primary" href="#booking" data-i18n="navBook">احجز موعداً</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge" data-i18n="badge">معتمد من هيئة الصحة بدبي (DHA) • تعقيم أوروبي</div>
+          <h1 data-i18n="heroTitle">ابتسامة هوليوود بتقنية رقمية وراحة تامة</h1>
+          <p data-i18n="heroDesc">
+            نجمع بين دقة التصميم الرقمي للابتسامة، خصوصية الأجنحة الخاصة للسيدات وكبار الشخصيات، وفريق استشاري يتحدث العربية والإنجليزية بطلاقة.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-wa" href="https://wa.me/971500000000?text=Hello%20Elite%20Dental%2C%20I%20would%20like%20to%20book%20a%20consultation." target="_blank" rel="noopener" data-i18n="waBtn">
+              تواصل عبر واتساب الآن
+            </a>
+            <a class="btn btn-gold" href="#services" data-i18n="exploreBtn">استكشف الباقات</a>
+          </div>
+
+          <div class="trust-strip">
+            <div class="trust-item">
+              <strong>4.9 ★</strong>
+              <span data-i18n="stat1">+1,400 تقييم موثق</span>
+            </div>
+            <div class="trust-item">
+              <strong>0%</strong>
+              <span data-i18n="stat2">تقسيط شهري ميسر</span>
+            </div>
+            <div class="trust-item">
+              <strong>24/7</strong>
+              <span data-i18n="stat3">طوارئ الأسنان</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card" id="booking">
+          <h2 data-i18n="formTitle">حجز استشارة فورية</h2>
+          <p data-i18n="formDesc">أدخل بياناتك وسيتم تأكيد موعدك خلال دقائق عبر واتساب.</p>
+          <form id="bookingForm">
+            <div class="field">
+              <label data-i18n="lblName">الاسم الكامل</label>
+              <input type="text" required placeholder="مثال: سارة المنصوري" />
+            </div>
+            <div class="field">
+              <label data-i18n="lblPhone">رقم الجوال / واتساب</label>
+              <input type="tel" required placeholder="+971 50 XXX XXXX" />
+            </div>
+            <div class="field">
+              <label data-i18n="lblService">الخدمة المطلوبة</label>
+              <select>
+                <option data-i18n="opt1">عدسات الفينير (Hollywood Smile)</option>
+                <option data-i18n="opt2">زراعة الأسنان الفورية</option>
+                <option data-i18n="opt3">تقويم شفاف (Invisalign)</option>
+                <option data-i18n="opt4">تبييض بالليزر وتنظيف</option>
+              </select>
+            </div>
+            <button class="btn btn-gold" style="width:100%;" type="submit" data-i18n="submitBtn">
+              إرسال الطلب إلى واتساب
+            </button>
+            <div class="card-note" data-i18n="formNote">خصوصيتك محفوظة بالكامل • استشارة أولية شفافة</div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <span data-i18n="secTag">خدماتنا التخصصية</span>
+          <h2 data-i18n="secTitle">حلول تجميلية وعلاجية بمعايير عالمية</h2>
+          <p data-i18n="secSub">مسح ثلاثي الأبعاد بدون طبعات تقليدية ومعاينة للنتيجة قبل البدء.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="icon-box">✦</div>
+            <h3 data-i18n="s1Title">فينير إيماكس (E.max Veneers)</h3>
+            <p data-i18n="s1Desc">عدسات فائقة الرقة تحافظ على ميناء السن الطبيعي بلون وشفافية تحاكي الأسنان الحقيقية.</p>
+            <span class="price-tag" data-i18n="s1Tag">كفالة مخبرية ممتدة</span>
+          </article>
+
+          <article class="card">
+            <div class="icon-box">◈</div>
+            <h3 data-i18n="s2Title">زراعة الأسنان الرقمية</h3>
+            <p data-i18n="s2Desc">تخطيط ثلاثي الأبعاد للغرسات السويسرية والألمانية بأقل تدخل جراحي وأسرع تعافٍ.</p>
+            <span class="price-tag" data-i18n="s2Tag">فحص CBCT متكامل</span>
+          </article>
+
+          <article class="card">
+            <div class="icon-box">❖</div>
+            <h3 data-i18n="s3Title">التقويم الشفاف والليزر</h3>
+            <p data-i18n="s3Desc">تصحيح اصطفاف الأسنان بدون أسلاك معدنية، مع جلسات تبييض آمنة لحساسية أقل.</p>
+            <span class="price-tag" data-i18n="s3Tag">نتائج خلال زيارة واحدة</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="vip">
+      <div class="container">
+        <div class="vip-box">
+          <div>
+            <h2 data-i18n="vipTitle">جناح خاص للخصوصية والراحة</h2>
+            <p style="color:rgba(255,255,255,0.8);font-size:14px;" data-i18n="vipDesc">
+              صممنا العيادة لتناسب العائلات الخليجية والزوار الباحثين عن الهدوء والسرية التامة.
+            </p>
+            <ul class="vip-list">
+              <li data-i18n="vip1">✓ غرف علاج مستقلة بالكامل مع إمكانية حجز طبيبات للنساء.</li>
+              <li data-i18n="vip2">✓ خدمة صف السيارات (Valet) ومدخل خاص لكبار الشخصيات.</li>
+              <li data-i18n="vip3">✓ خطة علاج مكتوبة وواضحة بدون رسوم خفية.</li>
+            </ul>
+          </div>
+          <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(197,160,89,0.35);border-radius:20px;padding:24px;">
+            <div style="color:var(--gold-light);font-weight:700;margin-bottom:8px;" data-i18n="vipCardTitle">باقة التقييم والابتسامة</div>
+            <div style="font-size:30px;font-weight:800;margin-bottom:10px;">AED 399</div>
+            <p style="font-size:13px;color:rgba(255,255,255,0.78);margin-bottom:16px;" data-i18n="vipCardDesc">
+              تشمل الفحص السريري، الأشعة الرقمية، وتصميم محاكاة الابتسامة (DSD).
+            </p>
+            <a class="btn btn-gold" style="width:100%;" href="#booking" data-i18n="vipBtn">احجز الباقة الآن</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="insurance">
+      <div class="container">
+        <div class="section-head">
+          <span data-i18n="insTag">شركاء التأمين والدفع</span>
+          <h2 data-i18n="insTitle">نقبل أبرز شبكات التأمين وخطط التقسيط</h2>
+        </div>
+        <div class="insurance-pills">
+          <div class="pill">Daman</div>
+          <div class="pill">AXA / GIG</div>
+          <div class="pill">Bupa Global</div>
+          <div class="pill">Thiqa</div>
+          <div class="pill">Tabby • 0%</div>
+          <div class="pill">Tamara • 0%</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-flex">
+      <div>
+        <strong style="color:#fff;" data-i18n="brandName">عيادة النخبة لطب الأسنان</strong>
+        <div>Jumeirah Beach Road, Villa 14, Dubai, UAE</div>
+      </div>
+      <div>Sat–Thu: 9:00 AM – 9:00 PM • +971 50 000 0000</div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/971500000000" target="_blank" rel="noopener">WhatsApp</a>
+
+  <script>
+    const dict = {
+      ar: {
+        brandName: "عيادة النخبة لطب الأسنان",
+        brandSub: "DUBAI • JUMEIRAH • VIP CARE",
+        navServices: "الخدمات",
+        navVip: "تجربة كبار الشخصيات",
+        navInsurance: "التأمين والتقسيط",
+        navBook: "احجز موعداً",
+        badge: "معتمد من هيئة الصحة بدبي (DHA) • تعقيم أوروبي",
+        heroTitle: "ابتسامة هوليوود بتقنية رقمية وراحة تامة",
+        heroDesc: "نجمع بين دقة التصميم الرقمي للابتسامة، خصوصية الأجنحة الخاصة للسيدات وكبار الشخصيات، وفريق استشاري يتحدث العربية والإنجليزية بطلاقة.",
+        waBtn: "تواصل عبر واتساب الآن",
+        exploreBtn: "استكشف الباقات",
+        stat1: "+1,400 تقييم موثق",
+        stat2: "تقسيط شهري ميسر",
+        stat3: "طوارئ الأسنان",
+        formTitle: "حجز استشارة فورية",
+        formDesc: "أدخل بياناتك وسيتم تأكيد موعدك خلال دقائق عبر واتساب.",
+        lblName: "الاسم الكامل",
+        lblPhone: "رقم الجوال / واتساب",
+        lblService: "الخدمة المطلوبة",
+        opt1: "عدسات الفينير (Hollywood Smile)",
+        opt2: "زراعة الأسنان الفورية",
+        opt3: "تقويم شفاف (Invisalign)",
+        opt4: "تبييض بالليزر وتنظيف",
+        submitBtn: "إرسال الطلب إلى واتساب",
+        formNote: "خصوصيتك محفوظة بالكامل • استشارة أولية شفافة",
+        secTag: "خدماتنا التخصصية",
+        secTitle: "حلول تجميلية وعلاجية بمعايير عالمية",
+        secSub: "مسح ثلاثي الأبعاد بدون طبعات تقليدية ومعاينة للنتيجة قبل البدء.",
+        s1Title: "فينير إيماكس (E.max Veneers)",
+        s1Desc: "عدسات فائقة الرقة تحافظ على ميناء السن الطبيعي بلون وشفافية تحاكي الأسنان الحقيقية.",
+        s1Tag: "كفالة مخبرية ممتدة",
+        s2Title: "زراعة الأسنان الرقمية",
+        s2Desc: "تخطيط ثلاثي الأبعاد للغرسات السويسرية والألمانية بأقل تدخل جراحي وأسرع تعافٍ.",
+        s2Tag: "فحص CBCT متكامل",
+        s3Title: "التقويم الشفاف والليزر",
+        s3Desc: "تصحيح اصطفاف الأسنان بدون أسلاك معدنية، مع جلسات تبييض آمنة لحساسية أقل.",
+        s3Tag: "نتائج خلال زيارة واحدة",
+        vipTitle: "جناح خاص للخصوصية والراحة",
+        vipDesc: "صممنا العيادة لتناسب العائلات الخليجية والزوار الباحثين عن الهدوء والسرية التامة.",
+        vip1: "✓ غرف علاج مستقلة بالكامل مع إمكانية حجز طبيبات للنساء.",
+        vip2: "✓ خدمة صف السيارات (Valet) ومدخل خاص لكبار الشخصيات.",
+        vip3: "✓ خطة علاج مكتوبة وواضحة بدون رسوم خفية.",
+        vipCardTitle: "باقة التقييم والابتسامة",
+        vipCardDesc: "تشمل الفحص السريري، الأشعة الرقمية، وتصميم محاكاة الابتسامة (DSD).",
+        vipBtn: "احجز الباقة الآن",
+        insTag: "شركاء التأمين والدفع",
+        insTitle: "نقبل أبرز شبكات التأمين وخطط التقسيط"
+      },
+      en: {
+        brandName: "Elite Dental Clinic",
+        brandSub: "DUBAI • JUMEIRAH • VIP CARE",
+        navServices: "Services",
+        navVip: "VIP Experience",
+        navInsurance: "Insurance & Plans",
+        navBook: "Book Visit",
+        badge: "DHA Licensed • European Sterilization Standards",
+        heroTitle: "Digital Smile Design with Effortless Comfort",
+        heroDesc: "Precision 3D smile planning, private suites for ladies & VIP guests, and bilingual specialists fluent in Arabic and English.",
+        waBtn: "Chat on WhatsApp",
+        exploreBtn: "Explore Packages",
+        stat1: "1,400+ Verified Reviews",
+        stat2: "Split Monthly Payments",
+        stat3: "Emergency Dental Care",
+        formTitle: "Instant Consultation Request",
+        formDesc: "Share your details and our concierge will confirm via WhatsApp.",
+        lblName: "Full Name",
+        lblPhone: "Mobile / WhatsApp",
+        lblService: "Treatment",
+        opt1: "E.max Veneers (Hollywood Smile)",
+        opt2: "Immediate Dental Implants",
+        opt3: "Clear Aligners (Invisalign)",
+        opt4: "Laser Whitening & Hygiene",
+        submitBtn: "Send Request to WhatsApp",
+        formNote: "Discreet concierge • Transparent treatment plans",
+        secTag: "Specialty Care",
+        secTitle: "Aesthetic & Restorative Dentistry",
+        secSub: "Digital intraoral scans with zero messy impressions and smile previews upfront.",
+        s1Title: "E.max Veneers",
+        s1Desc: "Ultra-thin porcelain shells crafted for natural translucency and conservative enamel care.",
+        s1Tag: "Extended Lab Warranty",
+        s2Title: "Guided Dental Implants",
+        s2Desc: "3D-planned Swiss & German implants for minimal downtime and predictable aesthetics.",
+        s2Tag: "CBCT Included",
+        s3Title: "Clear Aligners & Laser Care",
+        s3Desc: "Discreet alignment without brackets, paired with low-sensitivity whitening.",
+        s3Tag: "Same-Day Glow",
+        vipTitle: "Private Suites Built for Discretion",
+        vipDesc: "Designed for GCC families and international guests who value calm privacy.",
+        vip1: "✓ Fully enclosed suites with female dentist options on request.",
+        vip2: "✓ Valet parking and dedicated VIP entry.",
+        vip3: "✓ Itemized treatment plans with zero hidden fees.",
+        vipCardTitle: "Smile Assessment Package",
+        vipCardDesc: "Includes clinical exam, digital X-rays, and Digital Smile Design preview.",
+        vipBtn: "Book Package",
+        insTag: "Insurance & Flexible Pay",
+        insTitle: "Accepted Networks & Installment Options"
+      }
+    };
+
+    let currentLang = "ar";
+    const toggleBtn = document.getElementById("langToggle");
+
+    toggleBtn.addEventListener("click", () => {
+      currentLang = currentLang === "ar" ? "en" : "ar";
+      document.documentElement.lang = currentLang;
+      document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
+      document.body.dir = currentLang === "ar" ? "rtl" : "ltr";
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[currentLang][key]) el.textContent = dict[currentLang][key];
+      });
+    });
+
+    document.getElementById("bookingForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = e.target.querySelector('input[type="text"]').value.trim();
+      const phone = e.target.querySelector('input[type="tel"]').value.trim();
+      const service = e.target.querySelector("select").value;
+      const text = encodeURIComponent(`Hi Elite Dental, Name: ${name}, Phone: ${phone}, Service: ${service}`);
+      window.open(`https://wa.me/971500000000?text=${text}`, "_blank", "noopener");
+    });
+  </script>
+</body>
+</html>
